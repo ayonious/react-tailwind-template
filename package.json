@@ -30,7 +30,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "webpack": "^5.111.1",
-    "webpack-cli": "^7.2.3",
+    "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.0.0"
   },
   "dependencies": {
