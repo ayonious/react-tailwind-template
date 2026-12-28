@@ -30,15 +30,15 @@
   integrity sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==
 
 "@babel/core@^8.0.6":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.8.tgz#2648269183ece1e1ad71f545589f456bd93b190a"
-  integrity sha512-OjxntTfWAy184nySj9rZPkN3XqW2VAN9E9r1dvla61+HMUiPMlOrl8mN59i22MoFAVooE20rnZrezM8JGpI2mA==
+  version "8.1.9"
+  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.9.tgz#a6032c04692cdfc2936d4240f29aa827aec3f2c3"
+  integrity sha512-O6KiOenOU86KVgv+93zq8QKLvg1pljxWHMApSi2wdWC7ZV4Mgt/v7htasbYWsBh4OMLCNVQqgJX5ALYl93l68g==
   dependencies:
     "@babel/code-frame" "^8.1.8"
-    "@babel/generator" "^8.1.8"
+    "@babel/generator" "^8.1.9"
     "@babel/helper-compilation-targets" "^8.1.5"
     "@babel/helpers" "^8.1.8"
-    "@babel/parser" "^8.1.8"
+    "@babel/parser" "^8.1.9"
     "@babel/template" "^8.1.5"
     "@babel/traverse" "^8.1.8"
     "@babel/types" "^8.1.8"
@@ -52,7 +52,7 @@
     obug "^3.0.0"
     verkit "^0.5.0"
 
-"@babel/generator@^8.1.8":
+"@babel/generator@^8.1.8", "@babel/generator@^8.1.9":
   version "8.1.9"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.9.tgz#18cd9f3815726c318ae79ce8f4c559e8883783fa"
   integrity sha512-Xifz+mfkJT1FhZ2H5UhimkjQ1vn97uJPaKWL5UQcm7EIHFzIOiO39xuhjAS58oe/nT0xvNs96+B2rbuQ/Ydiqg==
@@ -3554,9 +3554,9 @@ webpack-sources@^3.8.0:
   integrity sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==
 
 webpack@^5.111.1:
-  version "5.114.1"
-  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.1.tgz#9f3c227ba36429fe16b93436720c475fbad9e265"
-  integrity sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==
+  version "5.114.4"
+  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.4.tgz#713d158dbc70e0bd4baa9fa1ccd1e344b546f863"
+  integrity sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==
   dependencies:
     "@types/estree" "^1.0.8"
     "@types/json-schema" "^7.0.15"
